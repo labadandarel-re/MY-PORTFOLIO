@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">My<span>Portfolio</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Darel A. Labadan</span></h1>
+            <h2>I am a <span id="typing-text"></span><span class="cursor">|</span></h2>
+            <p>Crafting, functional, and user-friendly web experiences.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <div class="about-container">
+            <div class="about-image">
+                <img src="535012197_122103749138975567_149.jpg" alt="Darel's Profile Picture">
+            </div>
+            
+            <div class="about-text">
+                <p>I am Darel A. Labadan, 19 years old living in Purok 2 Imelda Bunawan Agusan del Sur and a first-year IT student at Agusan del Sur State University, actively building my foundation in technology. Currently, I am focusing on mastering the  fundamentals of web development to create clean, responsive, and user-friendly digital experiences.  </p>
+                <div class="skills">
+                    <span class="skill-badge">HTML</span>
+                    <span class="skill-badge">CSS</span>
+                    <span class="skill-badge">JavaScript</span>
+                    <span class="skill-badge">Responsive Design</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section bg-light">
+        <h2>My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Announcement Board</h3>
+                <p>A Basic JavaScript Interaction  The ADSSU Announcement Board.</p>
+                <a href="https://labadandarel-re.github.io/Announcement-board/" class="project-link">View Project →</a>
+            </div>
+            <div class="project-card">
+                <h3>Service Inquiry Form</h3>
+                <p>A Service Inquiry Form.</p>
+                <a href="https://labadandarel-re.github.io/Accessible-Forms-Media-Integration-BLS/" class="project-link">View Project →</a>
+            </div>
+            <div class="project-card">
+                <h3>Company Profile Card</h3>
+                <p>A Company Profile Card  .</p>
+                <a href="https://labadandarel-re.github.io/itpc100-midterm-labadan/" class="project-link">View Project →</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Get In Touch</h2>
+        <form id="contact-form" class="contact-form">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Darel. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
